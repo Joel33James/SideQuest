@@ -1,93 +1,87 @@
 {
-  "lastUpdated": "2026-12-18T23:24:44.695341+00:00",
-  "locationCount": 36,
-  "errors": [],
+  "lastUpdated": "2026-12-19T04:03:52.565871+00:00",
+  "locationCount": 35,
+  "errors": [
+    {
+      "lat": 49.85,
+      "lon": -122.99,
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    }
+  ],
   "weatherCache": {
     "50.375,-122.49": {
       "weatherByDay": {
-        "2026-12-18": {
-          "temperature_f": 31.3,
-          "overnight_low_f": 9.0,
-          "cloud_cover_pct": 90,
-          "wind_speed_mph": 14.1,
-          "wind_gust_mph": 35.1,
-          "overnight_snowfall_in": 4.381889763779528,
-          "precipitation_in": 15.9,
-          "precipitation_probability_pct": 81,
-          "humidity_pct": 97,
-          "visibility_mi": 4.163197335553705
-        },
         "2026-12-19": {
-          "temperature_f": 21.0,
-          "overnight_low_f": 7.7,
-          "cloud_cover_pct": 88,
-          "wind_speed_mph": 7.9,
-          "wind_gust_mph": 15.7,
-          "overnight_snowfall_in": 0.0,
-          "precipitation_in": 0.0,
-          "precipitation_probability_pct": 24,
-          "humidity_pct": 91,
-          "visibility_mi": 9.095343432711546
+          "temperature_f": 20.9,
+          "overnight_low_f": 7.4,
+          "cloud_cover_pct": 62,
+          "wind_speed_mph": 8.4,
+          "wind_gust_mph": 19.0,
+          "overnight_snowfall_in": 0.22047244094488191,
+          "precipitation_in": 0.8,
+          "precipitation_probability_pct": 23,
+          "humidity_pct": 89,
+          "visibility_mi": 9.781444567338164
         },
         "2026-12-20": {
-          "temperature_f": 19.8,
-          "overnight_low_f": 6.0,
+          "temperature_f": 22.2,
+          "overnight_low_f": 9.8,
           "cloud_cover_pct": 100,
-          "wind_speed_mph": 8.2,
-          "wind_gust_mph": 8.9,
-          "overnight_snowfall_in": 0.0,
-          "precipitation_in": 0.0,
-          "precipitation_probability_pct": 33,
+          "wind_speed_mph": 8.7,
+          "wind_gust_mph": 18.7,
+          "overnight_snowfall_in": 0.2755905511811023,
+          "precipitation_in": 1.0,
+          "precipitation_probability_pct": 19,
           "humidity_pct": 95,
-          "visibility_mi": 11.903301974722558
+          "visibility_mi": 10.112580312426212
         },
         "2026-12-21": {
-          "temperature_f": 17.4,
-          "overnight_low_f": -1.5,
-          "cloud_cover_pct": 46,
-          "wind_speed_mph": 6.4,
-          "wind_gust_mph": 4.5,
-          "overnight_snowfall_in": 0.0,
-          "precipitation_in": 0.0,
-          "precipitation_probability_pct": 15,
-          "humidity_pct": 95,
-          "visibility_mi": 14.999937862726336
-        },
-        "2026-12-22": {
-          "temperature_f": 17.3,
-          "overnight_low_f": 0.1,
-          "cloud_cover_pct": 4,
-          "wind_speed_mph": 6.4,
+          "temperature_f": 17.9,
+          "overnight_low_f": 1.3,
+          "cloud_cover_pct": 67,
+          "wind_speed_mph": 6.5,
           "wind_gust_mph": 4.3,
           "overnight_snowfall_in": 0.0,
           "precipitation_in": 0.0,
-          "precipitation_probability_pct": 9,
-          "humidity_pct": 90,
+          "precipitation_probability_pct": 11,
+          "humidity_pct": 94,
+          "visibility_mi": 14.999937862726336
+        },
+        "2026-12-22": {
+          "temperature_f": 16.9,
+          "overnight_low_f": 0.1,
+          "cloud_cover_pct": 11,
+          "wind_speed_mph": 6.2,
+          "wind_gust_mph": 4.7,
+          "overnight_snowfall_in": 0.0,
+          "precipitation_in": 0.0,
+          "precipitation_probability_pct": 5,
+          "humidity_pct": 89,
           "visibility_mi": 14.999937862726336
         },
         "2026-12-23": {
-          "temperature_f": 15.5,
-          "overnight_low_f": 0.4,
-          "cloud_cover_pct": 89,
-          "wind_speed_mph": 6.7,
-          "wind_gust_mph": 8.3,
-          "overnight_snowfall_in": 0.0,
-          "precipitation_in": 0.0,
-          "precipitation_probability_pct": 55,
+          "temperature_f": 18.9,
+          "overnight_low_f": 1.9,
+          "cloud_cover_pct": 93,
+          "wind_speed_mph": 7.2,
+          "wind_gust_mph": 9.2,
+          "overnight_snowfall_in": 0.19291338582677164,
+          "precipitation_in": 0.7,
+          "precipitation_probability_pct": 59,
           "humidity_pct": 100,
-          "visibility_mi": 12.242080604471397
+          "visibility_mi": 9.353728857792635
         },
         "2026-12-24": {
-          "temperature_f": 30.2,
-          "overnight_low_f": 12.5,
-          "cloud_cover_pct": 98,
-          "wind_speed_mph": 8.3,
-          "wind_gust_mph": 8.9,
-          "overnight_snowfall_in": 0.6614173228346456,
-          "precipitation_in": 3.6,
-          "precipitation_probability_pct": 66,
+          "temperature_f": 29.9,
+          "overnight_low_f": 18.9,
+          "cloud_cover_pct": 96,
+          "wind_speed_mph": 7.3,
+          "wind_gust_mph": 9.6,
+          "overnight_snowfall_in": 1.2125984251968505,
+          "precipitation_in": 4.7,
+          "precipitation_probability_pct": 78,
           "humidity_pct": 100,
-          "visibility_mi": 0.4717275404824338
+          "visibility_mi": 0.5141859395777151
         }
       },
       "forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=50.375&lon=-122.49",
@@ -95,89 +89,77 @@
     },
     "50.07,-122.95": {
       "weatherByDay": {
-        "2026-12-18": {
-          "temperature_f": 27.8,
-          "overnight_low_f": 13.6,
-          "cloud_cover_pct": 100,
-          "wind_speed_mph": 16.8,
-          "wind_gust_mph": 35.3,
-          "overnight_snowfall_in": 3.5551181102362204,
-          "precipitation_in": 13.1,
-          "precipitation_probability_pct": 91,
-          "humidity_pct": 98,
-          "visibility_mi": 2.4777237873911044
-        },
         "2026-12-19": {
-          "temperature_f": 16.5,
-          "overnight_low_f": 7.6,
-          "cloud_cover_pct": 93,
-          "wind_speed_mph": 10.2,
-          "wind_gust_mph": 20.6,
-          "overnight_snowfall_in": 0.3307086614173228,
-          "precipitation_in": 1.2,
-          "precipitation_probability_pct": 36,
+          "temperature_f": 15.9,
+          "overnight_low_f": 11.5,
+          "cloud_cover_pct": 100,
+          "wind_speed_mph": 10.7,
+          "wind_gust_mph": 24.4,
+          "overnight_snowfall_in": 0.22047244094488191,
+          "precipitation_in": 0.8,
+          "precipitation_probability_pct": 38,
           "humidity_pct": 93,
-          "visibility_mi": 6.3405930381398585
+          "visibility_mi": 7.422813078653362
         },
         "2026-12-20": {
-          "temperature_f": 13.1,
-          "overnight_low_f": 1.1,
+          "temperature_f": 17.6,
+          "overnight_low_f": 3.5,
           "cloud_cover_pct": 100,
-          "wind_speed_mph": 6.1,
-          "wind_gust_mph": 11.2,
-          "overnight_snowfall_in": 0.3582677165354331,
-          "precipitation_in": 1.3,
-          "precipitation_probability_pct": 32,
-          "humidity_pct": 95,
-          "visibility_mi": 12.056575987671966
+          "wind_speed_mph": 11.9,
+          "wind_gust_mph": 25.0,
+          "overnight_snowfall_in": 0.42913385826771655,
+          "precipitation_in": 1.55,
+          "precipitation_probability_pct": 19,
+          "humidity_pct": 94,
+          "visibility_mi": 11.846601712503261
         },
         "2026-12-21": {
-          "temperature_f": 13.7,
-          "overnight_low_f": -4.8,
-          "cloud_cover_pct": 26,
-          "wind_speed_mph": 5.7,
-          "wind_gust_mph": 7.6,
+          "temperature_f": 13.9,
+          "overnight_low_f": -2.6,
+          "cloud_cover_pct": 62,
+          "wind_speed_mph": 5.2,
+          "wind_gust_mph": 6.9,
           "overnight_snowfall_in": 0.0,
           "precipitation_in": 0.0,
-          "precipitation_probability_pct": 18,
+          "precipitation_probability_pct": 17,
           "humidity_pct": 93,
           "visibility_mi": 14.999937862726336
         },
         "2026-12-22": {
-          "temperature_f": 15.1,
-          "overnight_low_f": -4.2,
-          "cloud_cover_pct": 7,
-          "wind_speed_mph": 6.1,
-          "wind_gust_mph": 4.3,
+          "temperature_f": 13.3,
+          "overnight_low_f": -4.3,
+          "cloud_cover_pct": 22,
+          "wind_speed_mph": 5.9,
+          "wind_gust_mph": 4.0,
           "overnight_snowfall_in": 0.0,
           "precipitation_in": 0.0,
-          "precipitation_probability_pct": 21,
-          "humidity_pct": 94,
+          "precipitation_probability_pct": 14,
+          "humidity_pct": 98,
           "visibility_mi": 14.999937862726336
         },
         "2026-12-23": {
-          "temperature_f": 14.6,
-          "overnight_low_f": -3.3,
-          "cloud_cover_pct": 95,
-          "wind_speed_mph": 4.1,
-          "wind_gust_mph": 3.6,
-          "overnight_snowfall_in": 0.0,
-          "precipitation_in": 0.0,
-          "precipitation_probability_pct": 73,
+          "temperature_f": 18.2,
+          "overnight_low_f": -0.3,
+          "cloud_cover_pct": 91,
+          "wind_speed_mph": 4.8,
+          "wind_gust_mph": 6.0,
+          "overnight_snowfall_in": 0.02755905511811024,
+          "precipitation_in": 0.7,
+          "precipitation_probability_pct": 82,
           "humidity_pct": 100,
-          "visibility_mi": 13.379192712540544
+          "visibility_mi": 7.950464165434278
         },
         "2026-12-24": {
-          "temperature_f": 25.3,
-          "overnight_low_f": 13.1,
-          "cloud_cover_pct": 98,
-          "wind_speed_mph": 5.9,
-          "wind_gust_mph": 12.1,
-          "overnight_snowfall_in": 2.7283464566929134,
-          "precipitation_in": 9.9,
-          "precipitation_probability_pct": 79,
-          "humidity_pct": 100,
-          "visibility_mi": 1.0055861409024818
+          "temperature_f": 25.7,
+          "overnight_low_f": 14.1,
+          "cloud_cover_pct": 96,
+          "wind_speed_mph": 5.1,
+          "wind_gust_mph": 9.8,
+          "overnight_snowfall_in": 3.4448818897637796,
+          "precipitation_in": 12.8,
+          "precipitation_probability_pct": 88,
+          "humidity_pct": 99,
+          "visibility_mi": 1.761075969030783
         }
       },
       "forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=50.07&lon=-122.95",
@@ -185,269 +167,155 @@
     },
     "49.92,-122.99": {
       "weatherByDay": {
-        "2026-12-18": {
-          "temperature_f": 29.7,
-          "overnight_low_f": 15.2,
-          "cloud_cover_pct": 100,
-          "wind_speed_mph": 29.7,
-          "wind_gust_mph": 42.1,
-          "overnight_snowfall_in": 5.346456692913386,
-          "precipitation_in": 19.4,
-          "precipitation_probability_pct": 95,
-          "humidity_pct": 98,
-          "visibility_mi": 1.291939552860179
-        },
         "2026-12-19": {
-          "temperature_f": 17.5,
-          "overnight_low_f": 13.2,
+          "temperature_f": 17.9,
+          "overnight_low_f": 13.8,
           "cloud_cover_pct": 100,
-          "wind_speed_mph": 13.7,
-          "wind_gust_mph": 20.4,
-          "overnight_snowfall_in": 1.18503937007874,
-          "precipitation_in": 4.3,
-          "precipitation_probability_pct": 46,
-          "humidity_pct": 92,
-          "visibility_mi": 6.550306336759169
+          "wind_speed_mph": 20.3,
+          "wind_gust_mph": 28.0,
+          "overnight_snowfall_in": 0.7716535433070866,
+          "precipitation_in": 2.8,
+          "precipitation_probability_pct": 44,
+          "humidity_pct": 93,
+          "visibility_mi": 4.9916922465109925
         },
         "2026-12-20": {
-          "temperature_f": 15.5,
-          "overnight_low_f": 2.9,
+          "temperature_f": 19.9,
+          "overnight_low_f": 5.2,
           "cloud_cover_pct": 100,
-          "wind_speed_mph": 10.5,
-          "wind_gust_mph": 12.1,
-          "overnight_snowfall_in": 0.46850393700787396,
-          "precipitation_in": 1.7,
-          "precipitation_probability_pct": 30,
-          "humidity_pct": 90,
-          "visibility_mi": 11.976959498925027
+          "wind_speed_mph": 24.0,
+          "wind_gust_mph": 31.8,
+          "overnight_snowfall_in": 0.8976377952755905,
+          "precipitation_in": 3.25,
+          "precipitation_probability_pct": 16,
+          "humidity_pct": 91,
+          "visibility_mi": 10.69706214970112
         },
         "2026-12-21": {
-          "temperature_f": 15.9,
-          "overnight_low_f": -1.8,
-          "cloud_cover_pct": 25,
-          "wind_speed_mph": 6.5,
-          "wind_gust_mph": 7.6,
+          "temperature_f": 16.1,
+          "overnight_low_f": 0.6,
+          "cloud_cover_pct": 59,
+          "wind_speed_mph": 6.4,
+          "wind_gust_mph": 6.9,
           "overnight_snowfall_in": 0.0,
           "precipitation_in": 0.0,
-          "precipitation_probability_pct": 19,
-          "humidity_pct": 89,
+          "precipitation_probability_pct": 14,
+          "humidity_pct": 90,
           "visibility_mi": 14.999937862726336
         },
         "2026-12-22": {
-          "temperature_f": 16.3,
-          "overnight_low_f": -2.2,
-          "cloud_cover_pct": 7,
-          "wind_speed_mph": 6.2,
-          "wind_gust_mph": 4.3,
+          "temperature_f": 15.5,
+          "overnight_low_f": -3.6,
+          "cloud_cover_pct": 22,
+          "wind_speed_mph": 6.1,
+          "wind_gust_mph": 4.0,
           "overnight_snowfall_in": 0.0,
           "precipitation_in": 0.0,
-          "precipitation_probability_pct": 25,
+          "precipitation_probability_pct": 18,
           "humidity_pct": 94,
           "visibility_mi": 14.999937862726336
         },
         "2026-12-23": {
-          "temperature_f": 16.6,
-          "overnight_low_f": 1.8,
-          "cloud_cover_pct": 99,
-          "wind_speed_mph": 4.0,
-          "wind_gust_mph": 3.6,
-          "overnight_snowfall_in": 0.0,
-          "precipitation_in": 0.0,
-          "precipitation_probability_pct": 75,
-          "humidity_pct": 98,
-          "visibility_mi": 13.379192712540544
-        },
-        "2026-12-24": {
-          "temperature_f": 25.8,
-          "overnight_low_f": 9.7,
-          "cloud_cover_pct": 100,
-          "wind_speed_mph": 7.2,
-          "wind_gust_mph": 12.1,
-          "overnight_snowfall_in": 4.6299212598425195,
-          "precipitation_in": 16.8,
+          "temperature_f": 19.2,
+          "overnight_low_f": 3.0,
+          "cloud_cover_pct": 91,
+          "wind_speed_mph": 4.7,
+          "wind_gust_mph": 6.0,
+          "overnight_snowfall_in": 0.05511811023622048,
+          "precipitation_in": 0.8,
           "precipitation_probability_pct": 83,
           "humidity_pct": 99,
-          "visibility_mi": 1.0055861409024818
+          "visibility_mi": 7.950464165434278
+        },
+        "2026-12-24": {
+          "temperature_f": 26.3,
+          "overnight_low_f": 13.2,
+          "cloud_cover_pct": 99,
+          "wind_speed_mph": 5.5,
+          "wind_gust_mph": 9.8,
+          "overnight_snowfall_in": 4.988188976377953,
+          "precipitation_in": 18.4,
+          "precipitation_probability_pct": 89,
+          "humidity_pct": 99,
+          "visibility_mi": 1.761075969030783
         }
       },
       "forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=49.92&lon=-122.99",
       "source": "Open-Meteo"
     },
-    "49.85,-122.99": {
-      "weatherByDay": {
-        "2026-12-18": {
-          "temperature_f": 23.4,
-          "overnight_low_f": 9.3,
-          "cloud_cover_pct": 100,
-          "wind_speed_mph": 25.5,
-          "wind_gust_mph": 39.6,
-          "overnight_snowfall_in": 11.547244094488189,
-          "precipitation_in": 41.9,
-          "precipitation_probability_pct": 96,
-          "humidity_pct": 96,
-          "visibility_mi": 0.3003280848049511
-        },
-        "2026-12-19": {
-          "temperature_f": 10.4,
-          "overnight_low_f": 5.2,
-          "cloud_cover_pct": 100,
-          "wind_speed_mph": 14.5,
-          "wind_gust_mph": 23.9,
-          "overnight_snowfall_in": 1.8188976377952757,
-          "precipitation_in": 6.6,
-          "precipitation_probability_pct": 45,
-          "humidity_pct": 90,
-          "visibility_mi": 1.162482756906558
-        },
-        "2026-12-20": {
-          "temperature_f": 12.1,
-          "overnight_low_f": -1.1,
-          "cloud_cover_pct": 100,
-          "wind_speed_mph": 8.5,
-          "wind_gust_mph": 8.9,
-          "overnight_snowfall_in": 0.46850393700787396,
-          "precipitation_in": 1.7,
-          "precipitation_probability_pct": 30,
-          "humidity_pct": 88,
-          "visibility_mi": 11.304584488051002
-        },
-        "2026-12-21": {
-          "temperature_f": 13.3,
-          "overnight_low_f": -5.3,
-          "cloud_cover_pct": 24,
-          "wind_speed_mph": 6.6,
-          "wind_gust_mph": 4.9,
-          "overnight_snowfall_in": 0.0,
-          "precipitation_in": 0.0,
-          "precipitation_probability_pct": 20,
-          "humidity_pct": 91,
-          "visibility_mi": 14.999937862726336
-        },
-        "2026-12-22": {
-          "temperature_f": 10.7,
-          "overnight_low_f": -6.1,
-          "cloud_cover_pct": 7,
-          "wind_speed_mph": 6.6,
-          "wind_gust_mph": 3.6,
-          "overnight_snowfall_in": 0.0,
-          "precipitation_in": 0.0,
-          "precipitation_probability_pct": 25,
-          "humidity_pct": 95,
-          "visibility_mi": 14.999937862726336
-        },
-        "2026-12-23": {
-          "temperature_f": 9.5,
-          "overnight_low_f": -4.5,
-          "cloud_cover_pct": 99,
-          "wind_speed_mph": 4.8,
-          "wind_gust_mph": 3.1,
-          "overnight_snowfall_in": 0.0,
-          "precipitation_in": 0.0,
-          "precipitation_probability_pct": 75,
-          "humidity_pct": 100,
-          "visibility_mi": 14.813010302359974
-        },
-        "2026-12-24": {
-          "temperature_f": 19.8,
-          "overnight_low_f": 4.8,
-          "cloud_cover_pct": 100,
-          "wind_speed_mph": 7.7,
-          "wind_gust_mph": 13.6,
-          "overnight_snowfall_in": 5.7047244094488185,
-          "precipitation_in": 20.7,
-          "precipitation_probability_pct": 84,
-          "humidity_pct": 100,
-          "visibility_mi": 1.8532441870580487
-        }
-      },
-      "forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=49.85&lon=-122.99",
-      "source": "Open-Meteo"
-    },
     "49.67,-123.14": {
       "weatherByDay": {
-        "2026-12-18": {
-          "temperature_f": 40.4,
-          "overnight_low_f": 30.3,
-          "cloud_cover_pct": 99,
-          "wind_speed_mph": 11.9,
-          "wind_gust_mph": 28.0,
-          "overnight_snowfall_in": 0.3031496062992126,
-          "precipitation_in": 11.8,
-          "precipitation_probability_pct": 89,
-          "humidity_pct": 100,
-          "visibility_mi": 8.947767407757217
-        },
         "2026-12-19": {
-          "temperature_f": 30.7,
-          "overnight_low_f": 26.7,
-          "cloud_cover_pct": 98,
-          "wind_speed_mph": 11.9,
-          "wind_gust_mph": 21.3,
-          "overnight_snowfall_in": 0.22047244094488191,
-          "precipitation_in": 0.8,
-          "precipitation_probability_pct": 37,
-          "humidity_pct": 94,
-          "visibility_mi": 10.697969353896628
+          "temperature_f": 31.6,
+          "overnight_low_f": 27.1,
+          "cloud_cover_pct": 99,
+          "wind_speed_mph": 10.3,
+          "wind_gust_mph": 20.4,
+          "overnight_snowfall_in": 0.44094488188976383,
+          "precipitation_in": 1.6,
+          "precipitation_probability_pct": 39,
+          "humidity_pct": 100,
+          "visibility_mi": 10.477897771757366
         },
         "2026-12-20": {
-          "temperature_f": 27.9,
-          "overnight_low_f": 14.5,
+          "temperature_f": 30.6,
+          "overnight_low_f": 16.9,
           "cloud_cover_pct": 100,
-          "wind_speed_mph": 7.7,
-          "wind_gust_mph": 12.1,
-          "overnight_snowfall_in": 0.19291338582677164,
-          "precipitation_in": 0.7,
-          "precipitation_probability_pct": 29,
-          "humidity_pct": 90,
-          "visibility_mi": 13.970658779375398
-        },
-        "2026-12-21": {
-          "temperature_f": 27.1,
-          "overnight_low_f": 8.0,
-          "cloud_cover_pct": 10,
-          "wind_speed_mph": 5.8,
-          "wind_gust_mph": 8.3,
+          "wind_speed_mph": 8.1,
+          "wind_gust_mph": 16.7,
           "overnight_snowfall_in": 0.0,
           "precipitation_in": 0.0,
-          "precipitation_probability_pct": 21,
+          "precipitation_probability_pct": 17,
+          "humidity_pct": 89,
+          "visibility_mi": 15.257030832515193
+        },
+        "2026-12-21": {
+          "temperature_f": 27.4,
+          "overnight_low_f": 7.7,
+          "cloud_cover_pct": 57,
+          "wind_speed_mph": 5.5,
+          "wind_gust_mph": 8.1,
+          "overnight_snowfall_in": 0.0,
+          "precipitation_in": 0.0,
+          "precipitation_probability_pct": 17,
           "humidity_pct": 98,
           "visibility_mi": 14.999937862726336
         },
         "2026-12-22": {
-          "temperature_f": 25.5,
-          "overnight_low_f": 6.5,
-          "cloud_cover_pct": 14,
+          "temperature_f": 25.2,
+          "overnight_low_f": 5.4,
+          "cloud_cover_pct": 27,
           "wind_speed_mph": 5.6,
           "wind_gust_mph": 6.7,
           "overnight_snowfall_in": 0.0,
           "precipitation_in": 0.0,
-          "precipitation_probability_pct": 31,
-          "humidity_pct": 98,
-          "visibility_mi": 14.87048728050008
+          "precipitation_probability_pct": 27,
+          "humidity_pct": 95,
+          "visibility_mi": 14.999937862726336
         },
         "2026-12-23": {
-          "temperature_f": 26.8,
-          "overnight_low_f": 10.7,
-          "cloud_cover_pct": 99,
-          "wind_speed_mph": 4.7,
-          "wind_gust_mph": 5.6,
-          "overnight_snowfall_in": 0.0,
-          "precipitation_in": 0.0,
-          "precipitation_probability_pct": 76,
-          "humidity_pct": 94,
-          "visibility_mi": 14.529248014714106
+          "temperature_f": 30.1,
+          "overnight_low_f": 13.8,
+          "cloud_cover_pct": 100,
+          "wind_speed_mph": 4.0,
+          "wind_gust_mph": 4.9,
+          "overnight_snowfall_in": 0.2755905511811023,
+          "precipitation_in": 1.6,
+          "precipitation_probability_pct": 83,
+          "humidity_pct": 99,
+          "visibility_mi": 7.242099245653498
         },
         "2026-12-24": {
-          "temperature_f": 33.6,
-          "overnight_low_f": 18.7,
+          "temperature_f": 34.2,
+          "overnight_low_f": 29.6,
           "cloud_cover_pct": 100,
-          "wind_speed_mph": 5.9,
-          "wind_gust_mph": 11.6,
-          "overnight_snowfall_in": 2.34251968503937,
-          "precipitation_in": 20.5,
-          "precipitation_probability_pct": 87,
+          "wind_speed_mph": 3.0,
+          "wind_gust_mph": 6.3,
+          "overnight_snowfall_in": 1.5433070866141732,
+          "precipitation_in": 28.8,
+          "precipitation_probability_pct": 89,
           "humidity_pct": 100,
-          "visibility_mi": 1.2520660643493606
+          "visibility_mi": 1.9055451303018631
         }
       },
       "forecastUrl": "https://forecast.weather.gov/MapClick.php?lat=49.67&lon=-123.14",
@@ -455,18 +323,6 @@
     },
     "48.9162,-121.608": {
       "weatherByDay": {
-        "2026-12-18": {
-          "temperature_f": 34.0,
-          "cloud_cover_pct": 90.36363636363636,
-          "wind_speed_mph": 12.1982583752,
-          "wind_gust_mph": 33.372593668,
-          "overnight_snowfall_in": 4.3,
-          "overnight_low_f": 31.0,
-          "humidity_pct": 93.14285714285714,
-          "precipitation_in": 0.35999999999999993,
-          "visibility_mi": 1.5927312314364899,
-          "precipitation_probability_pct": 95
-        },
         "2026-12-19": {
           "temperature_f": 30.0,
           "cloud_cover_pct": 91.25,
@@ -538,6 +394,18 @@
           "precipitation_in": 0.8200000000000001,
           "visibility_mi": null,
           "precipitation_probability_pct": 81
+        },
+        "2026-12-25": {
+          "temperature_f": 34.0,
+          "cloud_cover_pct": 86.0,
+          "wind_speed_mph": 12.329775985714287,
+          "wind_gust_mph": 25.317140024,
+          "overnight_snowfall_in": 8.5,
+          "overnight_low_f": 29.0,
+          "humidity_pct": 89.75,
+          "precipitation_in": 0.8600000000000001,
+          "visibility_mi": null,
+          "precipitation_probability_pct": 79
         }
       },
       "forecastUrl": "https://api.weather.gov/gridpoints/SEW/160,125/forecast",
@@ -545,18 +413,6 @@
     },
     "48.821,-121.601": {
       "weatherByDay": {
-        "2026-12-18": {
-          "temperature_f": 26.0,
-          "cloud_cover_pct": 89.22222222222223,
-          "wind_speed_mph": 22.597116715636364,
-          "wind_gust_mph": 36.824930944,
-          "overnight_snowfall_in": 4.8,
-          "overnight_low_f": 21.0,
-          "humidity_pct": 93.0,
-          "precipitation_in": 0.31000000000000005,
-          "visibility_mi": 1.5181855916089828,
-          "precipitation_probability_pct": 95
-        },
         "2026-12-19": {
           "temperature_f": 20.0,
           "cloud_cover_pct": 90.76923076923077,
@@ -628,6 +484,18 @@
           "precipitation_in": 0.8500000000000001,
           "visibility_mi": null,
           "precipitation_probability_pct": 82
+        },
+        "2026-12-25": {
+          "temperature_f": 24.0,
+          "cloud_cover_pct": 86.5,
+          "wind_speed_mph": 8.7459210992,
+          "wind_gust_mph": 27.618698208,
+          "overnight_snowfall_in": 9.500000000000002,
+          "overnight_low_f": 21.0,
+          "humidity_pct": 90.07692307692308,
+          "precipitation_in": 0.9500000000000001,
+          "visibility_mi": null,
+          "precipitation_probability_pct": 80
         }
       },
       "forecastUrl": "https://api.weather.gov/gridpoints/SEW/159,121/forecast",
@@ -635,18 +503,6 @@
     },
     "48.72,-121.815": {
       "weatherByDay": {
-        "2026-12-18": {
-          "temperature_f": 32.0,
-          "cloud_cover_pct": 90.4,
-          "wind_speed_mph": 10.932401374000001,
-          "wind_gust_mph": 24.166360932000003,
-          "overnight_snowfall_in": 4.0,
-          "overnight_low_f": 29.0,
-          "humidity_pct": 91.8,
-          "precipitation_in": 0.31,
-          "visibility_mi": 4.0841768178259406,
-          "precipitation_probability_pct": 93
-        },
         "2026-12-19": {
           "temperature_f": 28.0,
           "cloud_cover_pct": 90.14285714285714,
@@ -718,6 +574,18 @@
           "precipitation_in": 0.9099999999999999,
           "visibility_mi": null,
           "precipitation_probability_pct": 82
+        },
+        "2026-12-25": {
+          "temperature_f": 32.0,
+          "cloud_cover_pct": 87.0,
+          "wind_speed_mph": 8.5157652808,
+          "wind_gust_mph": 18.412465472,
+          "overnight_snowfall_in": 11.4,
+          "overnight_low_f": 28.0,
+          "humidity_pct": 90.0,
+          "precipitation_in": 1.1400000000000001,
+          "visibility_mi": null,
+          "precipitation_probability_pct": 80
         }
       },
       "forecastUrl": "https://api.weather.gov/gridpoints/SEW/151,117/forecast",
@@ -725,18 +593,6 @@
     },
     "48.689,-121.139": {
       "weatherByDay": {
-        "2026-12-18": {
-          "temperature_f": 32.0,
-          "cloud_cover_pct": 85.0,
-          "wind_speed_mph": 14.384738650000001,
-          "wind_gust_mph": 31.071035484,
-          "overnight_snowfall_in": 4.2,
-          "overnight_low_f": 30.0,
-          "humidity_pct": 88.45454545454545,
-          "precipitation_in": 0.36000000000000004,
-          "visibility_mi": 4.114176892390669,
-          "precipitation_probability_pct": 100
-        },
         "2026-12-19": {
           "temperature_f": 26.0,
           "cloud_cover_pct": 84.85714285714286,
@@ -808,6 +664,18 @@
           "precipitation_in": 0.6499999999999999,
           "visibility_mi": null,
           "precipitation_probability_pct": 77
+        },
+        "2026-12-25": {
+          "temperature_f": 32.0,
+          "cloud_cover_pct": 84.25,
+          "wind_speed_mph": 9.398029251333334,
+          "wind_gust_mph": 20.714023656,
+          "overnight_snowfall_in": 7.300000000000001,
+          "overnight_low_f": 27.0,
+          "humidity_pct": 83.6,
+          "precipitation_in": 0.7300000000000001,
+          "visibility_mi": null,
+          "precipitation_probability_pct": 78
         }
       },
       "forecastUrl": "https://api.weather.gov/gridpoints/SEW/172,111/forecast",
@@ -815,18 +683,6 @@
     },
     "48.5175,-120.679": {
       "weatherByDay": {
-        "2026-12-18": {
-          "temperature_f": 29.0,
-          "cloud_cover_pct": 96.5,
-          "wind_speed_mph": 10.357011828,
-          "wind_gust_mph": 27.618698208,
-          "overnight_snowfall_in": 2.5,
-          "overnight_low_f": 26.0,
-          "humidity_pct": 89.85714285714286,
-          "precipitation_in": 0.19000000000000003,
-          "visibility_mi": 2.0900051946760785,
-          "precipitation_probability_pct": 100
-        },
         "2026-12-19": {
           "temperature_f": 23.0,
           "cloud_cover_pct": 82.57142857142857,
@@ -898,6 +754,18 @@
           "precipitation_in": 0.9900000000000001,
           "visibility_mi": null,
           "precipitation_probability_pct": 75
+        },
+        "2026-12-25": {
+          "temperature_f": 25.0,
+          "cloud_cover_pct": 79.0,
+          "wind_speed_mph": 7.8252978256,
+          "wind_gust_mph": 16.110907288,
+          "overnight_snowfall_in": 6.4,
+          "overnight_low_f": 16.0,
+          "humidity_pct": 87.22222222222223,
+          "precipitation_in": 0.4600000000000001,
+          "visibility_mi": null,
+          "precipitation_probability_pct": 72
         }
       },
       "forecastUrl": "https://api.weather.gov/gridpoints/OTX/45,149/forecast",
@@ -905,18 +773,6 @@
     },
     "48.498,-121.064": {
       "weatherByDay": {
-        "2026-12-18": {
-          "temperature_f": 27.0,
-          "cloud_cover_pct": 89.0,
-          "wind_speed_mph": 16.3410631064,
-          "wind_gust_mph": 31.071035484,
-          "overnight_snowfall_in": 9.9,
-          "overnight_low_f": 22.0,
-          "humidity_pct": 93.36363636363636,
-          "precipitation_in": 0.62,
-          "visibility_mi": 0.7642876139109379,
-          "precipitation_probability_pct": 100
-        },
         "2026-12-19": {
           "temperature_f": 19.0,
           "cloud_cover_pct": 90.07692307692308,
@@ -988,6 +844,18 @@
           "precipitation_in": 0.67,
           "visibility_mi": null,
           "precipitation_probability_pct": 77
+        },
+        "2026-12-25": {
+          "temperature_f": 24.0,
+          "cloud_cover_pct": 85.5,
+          "wind_speed_mph": 11.50779092,
+          "wind_gust_mph": 24.166360932000003,
+          "overnight_snowfall_in": 8.100000000000001,
+          "overnight_low_f": 18.0,
+          "humidity_pct": 88.84210526315789,
+          "precipitation_in": 0.8099999999999999,
+          "visibility_mi": null,
+          "precipitation_probability_pct": 78
         }
       },
       "forecastUrl": "https://api.weather.gov/gridpoints/SEW/173,102/forecast",
@@ -995,18 +863,6 @@
     },
     "48.157,-120.907": {
       "weatherByDay": {
-        "2026-12-18": {
-          "temperature_f": 30.0,
-          "cloud_cover_pct": 100.0,
-          "wind_speed_mph": 13.233959557999999,
-          "wind_gust_mph": 28.7694773,
-          "overnight_snowfall_in": 5.900000000000001,
-          "overnight_low_f": 27.0,
-          "humidity_pct": 89.57142857142857,
-          "precipitation_in": 0.43000000000000005,
-          "visibility_mi": 0.3900009693414692,
-          "precipitation_probability_pct": 99
-        },
         "2026-12-19": {
           "temperature_f": 22.0,
           "cloud_cover_pct": 90.0,
@@ -1078,6 +934,18 @@
           "precipitation_in": 1.12,
           "visibility_mi": null,
           "precipitation_probability_pct": 82
+        },
+        "2026-12-25": {
+          "temperature_f": 26.0,
+          "cloud_cover_pct": 84.66666666666667,
+          "wind_speed_mph": 9.4363885544,
+          "wind_gust_mph": 18.412465472,
+          "overnight_snowfall_in": 8.7,
+          "overnight_low_f": 19.0,
+          "humidity_pct": 86.16666666666667,
+          "precipitation_in": 0.63,
+          "visibility_mi": null,
+          "precipitation_probability_pct": 80
         }
       },
       "forecastUrl": "https://api.weather.gov/gridpoints/OTX/35,133/forecast",
@@ -1085,18 +953,6 @@
     },
     "48.127,-121.179": {
       "weatherByDay": {
-        "2026-12-18": {
-          "temperature_f": 33.0,
-          "cloud_cover_pct": 91.0909090909091,
-          "wind_speed_mph": 11.672187933142858,
-          "wind_gust_mph": 34.52337276,
-          "overnight_snowfall_in": 9.200000000000001,
-          "overnight_low_f": 30.0,
-          "humidity_pct": 91.85714285714286,
-          "precipitation_in": 0.6799999999999999,
-          "visibility_mi": 0.5500013670200207,
-          "precipitation_probability_pct": 99
-        },
         "2026-12-19": {
           "temperature_f": 28.0,
           "cloud_cover_pct": 95.2,
@@ -1168,6 +1024,18 @@
           "precipitation_in": 0.74,
           "visibility_mi": null,
           "precipitation_probability_pct": 76
+        },
+        "2026-12-25": {
+          "temperature_f": 32.0,
+          "cloud_cover_pct": 85.66666666666667,
+          "wind_speed_mph": 6.904674552,
+          "wind_gust_mph": 16.110907288,
+          "overnight_snowfall_in": 8.200000000000001,
+          "overnight_low_f": 26.0,
+          "humidity_pct": 83.92857142857143,
+          "precipitation_in": 0.8200000000000001,
+          "visibility_mi": null,
+          "precipitation_probability_pct": 79
         }
       },
       "forecastUrl": "https://api.weather.gov/gridpoints/SEW/166,85/forecast",
@@ -1175,18 +1043,6 @@
     },
     "48.125,-120.876": {
       "weatherByDay": {
-        "2026-12-18": {
-          "temperature_f": 34.0,
-          "cloud_cover_pct": 99.0,
-          "wind_speed_mph": 8.055453644,
-          "wind_gust_mph": 23.01558184,
-          "overnight_snowfall_in": 4.6000000000000005,
-          "overnight_low_f": 29.0,
-          "humidity_pct": 94.0,
-          "precipitation_in": 0.33999999999999997,
-          "visibility_mi": 0.3950009817689239,
-          "precipitation_probability_pct": 100
-        },
         "2026-12-19": {
           "temperature_f": 29.0,
           "cloud_cover_pct": 93.33333333333333,
@@ -1258,6 +1114,18 @@
           "precipitation_in": 1.0999999999999999,
           "visibility_mi": null,
           "precipitation_probability_pct": 81
+        },
+        "2026-12-25": {
+          "temperature_f": 32.0,
+          "cloud_cover_pct": 84.75,
+          "wind_speed_mph": 8.247250159333333,
+          "wind_gust_mph": 12.658570012,
+          "overnight_snowfall_in": 7.700000000000001,
+          "overnight_low_f": 22.0,
+          "humidity_pct": 90.16666666666667,
+          "precipitation_in": 0.62,
+          "visibility_mi": null,
+          "precipitation_probability_pct": 80
         }
       },
       "forecastUrl": "https://api.weather.gov/gridpoints/OTX/35,131/forecast",
@@ -1265,18 +1133,6 @@
     },
     "48.053,-120.921": {
       "weatherByDay": {
-        "2026-12-18": {
-          "temperature_f": 29.0,
-          "cloud_cover_pct": 98.5,
-          "wind_speed_mph": 11.7379467384,
-          "wind_gust_mph": 29.920256392000002,
-          "overnight_snowfall_in": 4.1000000000000005,
-          "overnight_low_f": 26.0,
-          "humidity_pct": 94.33333333333333,
-          "precipitation_in": 0.31,
-          "visibility_mi": 0.42666772714280393,
-          "precipitation_probability_pct": 100
-        },
         "2026-12-19": {
           "temperature_f": 23.0,
           "cloud_cover_pct": 94.33333333333333,
@@ -1348,6 +1204,18 @@
           "precipitation_in": 1.09,
           "visibility_mi": null,
           "precipitation_probability_pct": 82
+        },
+        "2026-12-25": {
+          "temperature_f": 26.0,
+          "cloud_cover_pct": 85.25,
+          "wind_speed_mph": 6.5210815213333335,
+          "wind_gust_mph": 12.658570012,
+          "overnight_snowfall_in": 8.200000000000001,
+          "overnight_low_f": 18.0,
+          "humidity_pct": 89.66666666666667,
+          "precipitation_in": 0.62,
+          "visibility_mi": null,
+          "precipitation_probability_pct": 81
         }
       },
       "forecastUrl": "https://api.weather.gov/gridpoints/OTX/33,128/forecast",
@@ -1355,18 +1223,6 @@
     },
     "47.881,-123.127": {
       "weatherByDay": {
-        "2026-12-18": {
-          "temperature_f": 39.0,
-          "cloud_cover_pct": 80.0909090909091,
-          "wind_speed_mph": 7.192369325,
-          "wind_gust_mph": 20.714023656,
-          "overnight_snowfall_in": 0.0,
-          "overnight_low_f": 34.0,
-          "humidity_pct": 71.72727272727273,
-          "precipitation_in": 0.08,
-          "visibility_mi": 4.557154183880171,
-          "precipitation_probability_pct": 81
-        },
         "2026-12-19": {
           "temperature_f": 34.0,
           "cloud_cover_pct": 83.2,
@@ -1438,6 +1294,18 @@
           "precipitation_in": 0.9,
           "visibility_mi": null,
           "precipitation_probability_pct": 78
+        },
+        "2026-12-25": {
+          "temperature_f": 40.0,
+          "cloud_cover_pct": 81.0,
+          "wind_speed_mph": 11.9681025568,
+          "wind_gust_mph": 31.071035484,
+          "overnight_snowfall_in": 4.9,
+          "overnight_low_f": 32.0,
+          "humidity_pct": 72.10526315789474,
+          "precipitation_in": 0.9600000000000001,
+          "visibility_mi": null,
+          "precipitation_probability_pct": 73
         }
       },
       "forecastUrl": "https://api.weather.gov/gridpoints/SEW/102,86/forecast",
@@ -1445,18 +1313,6 @@
     },
     "47.46,-120.894": {
       "weatherByDay": {
-        "2026-12-18": {
-          "temperature_f": 32.0,
-          "cloud_cover_pct": 92.5,
-          "wind_speed_mph": 16.686296834,
-          "wind_gust_mph": 43.729605496000005,
-          "overnight_snowfall_in": 1.9000000000000001,
-          "overnight_low_f": 28.0,
-          "humidity_pct": 93.0,
-          "precipitation_in": 0.15000000000000002,
-          "visibility_mi": 0.3900009693414692,
-          "precipitation_probability_pct": 95
-        },
         "2026-12-19": {
           "temperature_f": 27.0,
           "cloud_cover_pct": 95.0,
@@ -1528,6 +1384,18 @@
           "precipitation_in": 0.64,
           "visibility_mi": null,
           "precipitation_probability_pct": 75
+        },
+        "2026-12-25": {
+          "temperature_f": 27.0,
+          "cloud_cover_pct": 79.66666666666667,
+          "wind_speed_mph": 5.178505914,
+          "wind_gust_mph": 9.206232736,
+          "overnight_snowfall_in": 4.5,
+          "overnight_low_f": 19.0,
+          "humidity_pct": 92.16666666666667,
+          "precipitation_in": 0.36000000000000004,
+          "visibility_mi": null,
+          "precipitation_probability_pct": 68
         }
       },
       "forecastUrl": "https://api.weather.gov/gridpoints/OTX/29,100/forecast",
@@ -1535,18 +1403,6 @@
     },
     "47.4274,-121.0269": {
       "weatherByDay": {
-        "2026-12-18": {
-          "temperature_f": 34.0,
-          "cloud_cover_pct": 85.5,
-          "wind_speed_mph": 11.0474792832,
-          "wind_gust_mph": 32.221814576,
-          "overnight_snowfall_in": 1.9000000000000004,
-          "overnight_low_f": 31.0,
-          "humidity_pct": 98.25,
-          "precipitation_in": 0.18000000000000002,
-          "visibility_mi": 2.807506978015833,
-          "precipitation_probability_pct": 87
-        },
         "2026-12-19": {
           "temperature_f": 30.0,
           "cloud_cover_pct": 91.6,
@@ -1618,6 +1474,18 @@
           "precipitation_in": 0.8200000000000001,
           "visibility_mi": null,
           "precipitation_probability_pct": 75
+        },
+        "2026-12-25": {
+          "temperature_f": 31.0,
+          "cloud_cover_pct": 82.75,
+          "wind_speed_mph": 3.6824930944000003,
+          "wind_gust_mph": 9.206232736,
+          "overnight_snowfall_in": 4.9,
+          "overnight_low_f": 23.0,
+          "humidity_pct": 95.38888888888889,
+          "precipitation_in": 0.43000000000000005,
+          "visibility_mi": null,
+          "precipitation_probability_pct": 73
         }
       },
       "forecastUrl": "https://api.weather.gov/gridpoints/PDT/75,195/forecast",
@@ -1625,18 +1493,6 @@
     },
     "46.93,-121.657": {
       "weatherByDay": {
-        "2026-12-18": {
-          "temperature_f": 30.0,
-          "cloud_cover_pct": 87.0,
-          "wind_speed_mph": 16.110907288,
-          "wind_gust_mph": 39.126489128,
-          "overnight_snowfall_in": 4.4,
-          "overnight_low_f": 25.0,
-          "humidity_pct": 96.7,
-          "precipitation_in": 0.33999999999999997,
-          "visibility_mi": 1.3311144195757267,
-          "precipitation_probability_pct": 100
-        },
         "2026-12-19": {
           "temperature_f": 24.0,
           "cloud_cover_pct": 96.8,
@@ -1708,6 +1564,18 @@
           "precipitation_in": 0.56,
           "visibility_mi": null,
           "precipitation_probability_pct": 73
+        },
+        "2026-12-25": {
+          "temperature_f": 29.0,
+          "cloud_cover_pct": 83.0,
+          "wind_speed_mph": 10.028217801714284,
+          "wind_gust_mph": 24.166360932000003,
+          "overnight_snowfall_in": 6.1000000000000005,
+          "overnight_low_f": 23.0,
+          "humidity_pct": 90.5,
+          "precipitation_in": 0.61,
+          "visibility_mi": null,
+          "precipitation_probability_pct": 79
         }
       },
       "forecastUrl": "https://api.weather.gov/gridpoints/SEW/140,32/forecast",
@@ -1715,18 +1583,6 @@
     },
     "46.803,-121.737": {
       "weatherByDay": {
-        "2026-12-18": {
-          "temperature_f": 29.0,
-          "cloud_cover_pct": 90.0,
-          "wind_speed_mph": 22.75985315288889,
-          "wind_gust_mph": 42.578826404000004,
-          "overnight_snowfall_in": 8.3,
-          "overnight_low_f": 24.0,
-          "humidity_pct": 89.77777777777777,
-          "precipitation_in": 0.56,
-          "visibility_mi": 0.7875019573241205,
-          "precipitation_probability_pct": 100
-        },
         "2026-12-19": {
           "temperature_f": 23.0,
           "cloud_cover_pct": 97.36363636363636,
@@ -1798,6 +1654,18 @@
           "precipitation_in": 0.67,
           "visibility_mi": null,
           "precipitation_probability_pct": 73
+        },
+        "2026-12-25": {
+          "temperature_f": 27.0,
+          "cloud_cover_pct": 85.0,
+          "wind_speed_mph": 11.178996893714286,
+          "wind_gust_mph": 20.714023656,
+          "overnight_snowfall_in": 7.000000000000001,
+          "overnight_low_f": 22.0,
+          "humidity_pct": 82.7,
+          "precipitation_in": 0.7000000000000001,
+          "visibility_mi": null,
+          "precipitation_probability_pct": 80
         }
       },
       "forecastUrl": "https://api.weather.gov/gridpoints/SEW/136,27/forecast",
@@ -1805,18 +1673,6 @@
     },
     "46.186,-121.492": {
       "weatherByDay": {
-        "2026-12-18": {
-          "temperature_f": 20.0,
-          "cloud_cover_pct": 85.16666666666667,
-          "wind_speed_mph": 33.56439018333334,
-          "wind_gust_mph": 50.634280048,
-          "overnight_snowfall_in": 2.9999999999999996,
-          "overnight_low_f": 16.0,
-          "humidity_pct": 87.85714285714286,
-          "precipitation_in": 0.18000000000000002,
-          "visibility_mi": 1.386253445511825,
-          "precipitation_probability_pct": 77
-        },
         "2026-12-19": {
           "temperature_f": 15.0,
           "cloud_cover_pct": 94.42857142857143,
@@ -1888,6 +1744,18 @@
           "precipitation_in": 1.5900000000000003,
           "visibility_mi": null,
           "precipitation_probability_pct": 81
+        },
+        "2026-12-25": {
+          "temperature_f": 17.0,
+          "cloud_cover_pct": 88.25,
+          "wind_speed_mph": 14.576535165333334,
+          "wind_gust_mph": 23.01558184,
+          "overnight_snowfall_in": 13.400000000000002,
+          "overnight_low_f": 11.0,
+          "humidity_pct": 79.0,
+          "precipitation_in": 0.91,
+          "visibility_mi": null,
+          "precipitation_probability_pct": 85
         }
       },
       "forecastUrl": "https://api.weather.gov/gridpoints/PDT/49,140/forecast",
@@ -1895,18 +1763,6 @@
     },
     "46.184,-122.197": {
       "weatherByDay": {
-        "2026-12-18": {
-          "temperature_f": 32.0,
-          "cloud_cover_pct": 88.16666666666667,
-          "wind_speed_mph": 12.274976981333333,
-          "wind_gust_mph": 21.864802748000002,
-          "overnight_snowfall_in": 1.5000000000000002,
-          "overnight_low_f": 28.0,
-          "humidity_pct": 98.2,
-          "precipitation_in": 0.15000000000000002,
-          "visibility_mi": 4.030010016528514,
-          "precipitation_probability_pct": 84
-        },
         "2026-12-19": {
           "temperature_f": 28.0,
           "cloud_cover_pct": 93.3529411764706,
@@ -1916,7 +1772,7 @@
           "overnight_low_f": 24.0,
           "humidity_pct": 93.6875,
           "precipitation_in": 1.01,
-          "visibility_mi": 1.4004201473896132,
+          "visibility_mi": 2.0187550175848483,
           "precipitation_probability_pct": 100
         },
         "2026-12-20": {
@@ -1928,7 +1784,7 @@
           "overnight_low_f": 21.0,
           "humidity_pct": 87.9,
           "precipitation_in": 1.7200000000000002,
-          "visibility_mi": 1.4630805595413696,
+          "visibility_mi": 1.0161136366460786,
           "precipitation_probability_pct": 100
         },
         "2026-12-21": {
@@ -1978,6 +1834,18 @@
           "precipitation_in": 1.5600000000000003,
           "visibility_mi": null,
           "precipitation_probability_pct": 83
+        },
+        "2026-12-25": {
+          "temperature_f": 26.0,
+          "cloud_cover_pct": 93.25,
+          "wind_speed_mph": 11.315994404666666,
+          "wind_gust_mph": 23.01558184,
+          "overnight_snowfall_in": 11.4,
+          "overnight_low_f": 24.0,
+          "humidity_pct": 91.0952380952381,
+          "precipitation_in": 1.19,
+          "visibility_mi": null,
+          "precipitation_probability_pct": 92
         }
       },
       "forecastUrl": "https://api.weather.gov/gridpoints/PQR/134,131/forecast",
@@ -1985,18 +1853,6 @@
     },
     "48.828,-121.689": {
       "weatherByDay": {
-        "2026-12-18": {
-          "temperature_f": 34.0,
-          "cloud_cover_pct": 88.5,
-          "wind_speed_mph": 11.836584946285715,
-          "wind_gust_mph": 27.618698208,
-          "overnight_snowfall_in": 2.9,
-          "overnight_low_f": 31.0,
-          "humidity_pct": 94.28571428571429,
-          "precipitation_in": 0.30000000000000004,
-          "visibility_mi": 3.7345547367243714,
-          "precipitation_probability_pct": 95
-        },
         "2026-12-19": {
           "temperature_f": 30.0,
           "cloud_cover_pct": 91.46666666666667,
@@ -2068,6 +1924,18 @@
           "precipitation_in": 0.8600000000000001,
           "visibility_mi": null,
           "precipitation_probability_pct": 82
+        },
+        "2026-12-25": {
+          "temperature_f": 34.0,
+          "cloud_cover_pct": 87.0,
+          "wind_speed_mph": 7.3649861888000006,
+          "wind_gust_mph": 19.563244564,
+          "overnight_snowfall_in": 9.000000000000002,
+          "overnight_low_f": 29.0,
+          "humidity_pct": 94.0,
+          "precipitation_in": 0.93,
+          "visibility_mi": null,
+          "precipitation_probability_pct": 80
         }
       },
       "forecastUrl": "https://api.weather.gov/gridpoints/SEW/156,121/forecast",
@@ -2075,18 +1943,6 @@
     },
     "48.4748,-121.075": {
       "weatherByDay": {
-        "2026-12-18": {
-          "temperature_f": 33.0,
-          "cloud_cover_pct": 88.7,
-          "wind_speed_mph": 11.7379467384,
-          "wind_gust_mph": 28.7694773,
-          "overnight_snowfall_in": 6.800000000000001,
-          "overnight_low_f": 29.0,
-          "humidity_pct": 95.4,
-          "precipitation_in": 0.62,
-          "visibility_mi": 1.4672763741658073,
-          "precipitation_probability_pct": 100
-        },
         "2026-12-19": {
           "temperature_f": 27.0,
           "cloud_cover_pct": 91.06666666666666,
@@ -2158,6 +2014,18 @@
           "precipitation_in": 0.6799999999999999,
           "visibility_mi": null,
           "precipitation_probability_pct": 77
+        },
+        "2026-12-25": {
+          "temperature_f": 31.0,
+          "cloud_cover_pct": 85.66666666666667,
+          "wind_speed_mph": 8.976076917600002,
+          "wind_gust_mph": 19.563244564,
+          "overnight_snowfall_in": 8.200000000000001,
+          "overnight_low_f": 25.0,
+          "humidity_pct": 89.46666666666667,
+          "precipitation_in": 0.8200000000000001,
+          "visibility_mi": null,
+          "precipitation_probability_pct": 78
         }
       },
       "forecastUrl": "https://api.weather.gov/gridpoints/SEW/172,101/forecast",
@@ -2165,18 +2033,6 @@
     },
     "47.942,-123.699": {
       "weatherByDay": {
-        "2026-12-18": {
-          "temperature_f": 31.0,
-          "cloud_cover_pct": 85.16666666666667,
-          "wind_speed_mph": 19.3330887456,
-          "wind_gust_mph": 37.975710036,
-          "overnight_snowfall_in": 2.900000000000001,
-          "overnight_low_f": 29.0,
-          "humidity_pct": 95.33333333333333,
-          "precipitation_in": 0.21999999999999997,
-          "visibility_mi": 2.435006052170455,
-          "precipitation_probability_pct": 97
-        },
         "2026-12-19": {
           "temperature_f": 26.0,
           "cloud_cover_pct": 89.46666666666667,
@@ -2248,6 +2104,18 @@
           "precipitation_in": 1.28,
           "visibility_mi": null,
           "precipitation_probability_pct": 83
+        },
+        "2026-12-25": {
+          "temperature_f": 32.0,
+          "cloud_cover_pct": 84.0,
+          "wind_speed_mph": 12.822967025142855,
+          "wind_gust_mph": 33.372593668,
+          "overnight_snowfall_in": 9.100000000000001,
+          "overnight_low_f": 28.0,
+          "humidity_pct": 93.82608695652173,
+          "precipitation_in": 1.09,
+          "visibility_mi": null,
+          "precipitation_probability_pct": 79
         }
       },
       "forecastUrl": "https://api.weather.gov/gridpoints/SEW/85,93/forecast",
@@ -2255,18 +2123,6 @@
     },
     "47.5282,-120.8253": {
       "weatherByDay": {
-        "2026-12-18": {
-          "temperature_f": 31.0,
-          "cloud_cover_pct": 92.0,
-          "wind_speed_mph": 15.535517742000001,
-          "wind_gust_mph": 43.729605496000005,
-          "overnight_snowfall_in": 1.7000000000000002,
-          "overnight_low_f": 28.0,
-          "humidity_pct": 89.16666666666667,
-          "precipitation_in": 0.12000000000000001,
-          "visibility_mi": 1.050002609765494,
-          "precipitation_probability_pct": 94
-        },
         "2026-12-19": {
           "temperature_f": 25.0,
           "cloud_cover_pct": 94.25,
@@ -2338,6 +2194,18 @@
           "precipitation_in": 0.61,
           "visibility_mi": null,
           "precipitation_probability_pct": 74
+        },
+        "2026-12-25": {
+          "temperature_f": 26.0,
+          "cloud_cover_pct": 78.75,
+          "wind_speed_mph": 6.329285006,
+          "wind_gust_mph": 10.357011828,
+          "overnight_snowfall_in": 4.5,
+          "overnight_low_f": 18.0,
+          "humidity_pct": 93.13333333333334,
+          "precipitation_in": 0.36000000000000004,
+          "visibility_mi": null,
+          "precipitation_probability_pct": 68
         }
       },
       "forecastUrl": "https://api.weather.gov/gridpoints/OTX/31,103/forecast",
@@ -2345,18 +2213,6 @@
     },
     "46.9145,-121.6415": {
       "weatherByDay": {
-        "2026-12-18": {
-          "temperature_f": 33.0,
-          "cloud_cover_pct": 87.18181818181819,
-          "wind_speed_mph": 14.384738650000001,
-          "wind_gust_mph": 37.975710036,
-          "overnight_snowfall_in": 3.3000000000000003,
-          "overnight_low_f": 28.0,
-          "humidity_pct": 94.11111111111111,
-          "precipitation_in": 0.31000000000000005,
-          "visibility_mi": 2.082005174792151,
-          "precipitation_probability_pct": 100
-        },
         "2026-12-19": {
           "temperature_f": 28.0,
           "cloud_cover_pct": 96.72727272727273,
@@ -2428,6 +2284,18 @@
           "precipitation_in": 0.6000000000000001,
           "visibility_mi": null,
           "precipitation_probability_pct": 73
+        },
+        "2026-12-25": {
+          "temperature_f": 32.0,
+          "cloud_cover_pct": 83.5,
+          "wind_speed_mph": 8.2856094624,
+          "wind_gust_mph": 23.01558184,
+          "overnight_snowfall_in": 6.300000000000001,
+          "overnight_low_f": 24.0,
+          "humidity_pct": 87.05,
+          "precipitation_in": 0.63,
+          "visibility_mi": null,
+          "precipitation_probability_pct": 79
         }
       },
       "forecastUrl": "https://api.weather.gov/gridpoints/SEW/140,31/forecast",
@@ -2435,18 +2303,6 @@
     },
     "46.4675,-121.5025": {
       "weatherByDay": {
-        "2026-12-18": {
-          "temperature_f": 33.0,
-          "cloud_cover_pct": 91.6,
-          "wind_speed_mph": 9.781622282,
-          "wind_gust_mph": 24.166360932000003,
-          "overnight_snowfall_in": 8.6,
-          "overnight_low_f": 29.0,
-          "humidity_pct": 97.42857142857143,
-          "precipitation_in": 0.79,
-          "visibility_mi": 0.6400015907142059,
-          "precipitation_probability_pct": 99
-        },
         "2026-12-19": {
           "temperature_f": 28.0,
           "cloud_cover_pct": 95.76923076923077,
@@ -2518,6 +2374,18 @@
           "precipitation_in": 0.5,
           "visibility_mi": null,
           "precipitation_probability_pct": 71
+        },
+        "2026-12-25": {
+          "temperature_f": 31.0,
+          "cloud_cover_pct": 86.66666666666667,
+          "wind_speed_mph": 4.603116368,
+          "wind_gust_mph": 14.960128196000001,
+          "overnight_snowfall_in": 4.800000000000001,
+          "overnight_low_f": 27.0,
+          "humidity_pct": 91.1875,
+          "precipitation_in": 0.48000000000000004,
+          "visibility_mi": null,
+          "precipitation_probability_pct": 80
         }
       },
       "forecastUrl": "https://api.weather.gov/gridpoints/SEW/140,10/forecast",
@@ -2525,18 +2393,6 @@
     },
     "48.483,-121.053": {
       "weatherByDay": {
-        "2026-12-18": {
-          "temperature_f": 28.0,
-          "cloud_cover_pct": 88.54545454545455,
-          "wind_speed_mph": 15.919110772666667,
-          "wind_gust_mph": 29.920256392000002,
-          "overnight_snowfall_in": 9.600000000000001,
-          "overnight_low_f": 23.0,
-          "humidity_pct": 94.33333333333333,
-          "precipitation_in": 0.62,
-          "visibility_mi": 0.7025017460573899,
-          "precipitation_probability_pct": 100
-        },
         "2026-12-19": {
           "temperature_f": 19.0,
           "cloud_cover_pct": 90.64285714285714,
@@ -2608,6 +2464,18 @@
           "precipitation_in": 0.67,
           "visibility_mi": null,
           "precipitation_probability_pct": 77
+        },
+        "2026-12-25": {
+          "temperature_f": 24.0,
+          "cloud_cover_pct": 85.0,
+          "wind_speed_mph": 10.932401374,
+          "wind_gust_mph": 21.864802748000002,
+          "overnight_snowfall_in": 7.9,
+          "overnight_low_f": 20.0,
+          "humidity_pct": 91.4,
+          "precipitation_in": 0.79,
+          "visibility_mi": null,
+          "precipitation_probability_pct": 78
         }
       },
       "forecastUrl": "https://api.weather.gov/gridpoints/SEW/173,101/forecast",
@@ -2615,18 +2483,6 @@
     },
     "47.515,-120.81": {
       "weatherByDay": {
-        "2026-12-18": {
-          "temperature_f": 27.0,
-          "cloud_cover_pct": 90.5,
-          "wind_speed_mph": 33.084898895,
-          "wind_gust_mph": 51.78505914,
-          "overnight_snowfall_in": 1.5000000000000002,
-          "overnight_low_f": 22.0,
-          "humidity_pct": 88.16666666666667,
-          "precipitation_in": 0.1,
-          "visibility_mi": 0.4850012054631091,
-          "precipitation_probability_pct": 92
-        },
         "2026-12-19": {
           "temperature_f": 20.0,
           "cloud_cover_pct": 92.75,
@@ -2698,6 +2554,18 @@
           "precipitation_in": 0.51,
           "visibility_mi": null,
           "precipitation_probability_pct": 73
+        },
+        "2026-12-25": {
+          "temperature_f": 20.0,
+          "cloud_cover_pct": 78.5,
+          "wind_speed_mph": 6.904674552,
+          "wind_gust_mph": 10.357011828,
+          "overnight_snowfall_in": 4.4,
+          "overnight_low_f": 14.0,
+          "humidity_pct": 93.22222222222223,
+          "precipitation_in": 0.32,
+          "visibility_mi": null,
+          "precipitation_probability_pct": 66
         }
       },
       "forecastUrl": "https://api.weather.gov/gridpoints/OTX/32,102/forecast",
@@ -2705,18 +2573,6 @@
     },
     "46.92,-121.805": {
       "weatherByDay": {
-        "2026-12-18": {
-          "temperature_f": 30.0,
-          "cloud_cover_pct": 90.11111111111111,
-          "wind_speed_mph": 22.91096555890909,
-          "wind_gust_mph": 54.086617323999995,
-          "overnight_snowfall_in": 7.5,
-          "overnight_low_f": 26.0,
-          "humidity_pct": 93.71428571428571,
-          "precipitation_in": 0.54,
-          "visibility_mi": 0.7112517678054358,
-          "precipitation_probability_pct": 99
-        },
         "2026-12-19": {
           "temperature_f": 26.0,
           "cloud_cover_pct": 96.5,
@@ -2788,6 +2644,18 @@
           "precipitation_in": 0.5900000000000001,
           "visibility_mi": null,
           "precipitation_probability_pct": 74
+        },
+        "2026-12-25": {
+          "temperature_f": 31.0,
+          "cloud_cover_pct": 83.75,
+          "wind_speed_mph": 15.288922222285713,
+          "wind_gust_mph": 35.674151852,
+          "overnight_snowfall_in": 5.900000000000001,
+          "overnight_low_f": 25.0,
+          "humidity_pct": 82.14285714285714,
+          "precipitation_in": 0.5900000000000001,
+          "visibility_mi": null,
+          "precipitation_probability_pct": 80
         }
       },
       "forecastUrl": "https://api.weather.gov/gridpoints/SEW/135,33/forecast",
@@ -2795,18 +2663,6 @@
     },
     "46.458,-121.442": {
       "weatherByDay": {
-        "2026-12-18": {
-          "temperature_f": 32.0,
-          "cloud_cover_pct": 90.0,
-          "wind_speed_mph": 13.809349104,
-          "wind_gust_mph": 32.221814576,
-          "overnight_snowfall_in": 8.4,
-          "overnight_low_f": 30.0,
-          "humidity_pct": 98.57142857142857,
-          "precipitation_in": 0.7500000000000001,
-          "visibility_mi": 0.7325018206221184,
-          "precipitation_probability_pct": 99
-        },
         "2026-12-19": {
           "temperature_f": 28.0,
           "cloud_cover_pct": 95.61538461538461,
@@ -2878,6 +2734,18 @@
           "precipitation_in": 0.48000000000000004,
           "visibility_mi": null,
           "precipitation_probability_pct": 71
+        },
+        "2026-12-25": {
+          "temperature_f": 31.0,
+          "cloud_cover_pct": 86.25,
+          "wind_speed_mph": 6.904674552,
+          "wind_gust_mph": 19.563244564,
+          "overnight_snowfall_in": 4.6000000000000005,
+          "overnight_low_f": 26.0,
+          "humidity_pct": 93.2,
+          "precipitation_in": 0.4600000000000001,
+          "visibility_mi": null,
+          "precipitation_probability_pct": 79
         }
       },
       "forecastUrl": "https://api.weather.gov/gridpoints/SEW/142,9/forecast",
@@ -2885,18 +2753,6 @@
     },
     "48.8566,-121.6644": {
       "weatherByDay": {
-        "2026-12-18": {
-          "temperature_f": 33.0,
-          "cloud_cover_pct": 89.91666666666667,
-          "wind_speed_mph": 14.576535165333334,
-          "wind_gust_mph": 40.277268219999996,
-          "overnight_snowfall_in": 3.9000000000000004,
-          "overnight_low_f": 30.0,
-          "humidity_pct": 91.66666666666667,
-          "precipitation_in": 0.31000000000000005,
-          "visibility_mi": 3.208189792088682,
-          "precipitation_probability_pct": 95
-        },
         "2026-12-19": {
           "temperature_f": 27.0,
           "cloud_cover_pct": 91.83333333333333,
@@ -2968,6 +2824,18 @@
           "precipitation_in": 0.8300000000000001,
           "visibility_mi": null,
           "precipitation_probability_pct": 82
+        },
+        "2026-12-25": {
+          "temperature_f": 33.0,
+          "cloud_cover_pct": 86.5,
+          "wind_speed_mph": 9.014436220666667,
+          "wind_gust_mph": 27.618698208,
+          "overnight_snowfall_in": 8.799999999999999,
+          "overnight_low_f": 29.0,
+          "humidity_pct": 90.0,
+          "precipitation_in": 0.9,
+          "visibility_mi": null,
+          "precipitation_probability_pct": 80
         }
       },
       "forecastUrl": "https://api.weather.gov/gridpoints/SEW/157,123/forecast",
@@ -2975,18 +2843,6 @@
     },
     "47.7448,-121.089": {
       "weatherByDay": {
-        "2026-12-18": {
-          "temperature_f": 34.0,
-          "cloud_cover_pct": 89.45454545454545,
-          "wind_speed_mph": 8.7459210992,
-          "wind_gust_mph": 31.071035484,
-          "overnight_snowfall_in": 4.3999999999999995,
-          "overnight_low_f": 31.0,
-          "humidity_pct": 95.75,
-          "precipitation_in": 0.39000000000000007,
-          "visibility_mi": 0.620001541004387,
-          "precipitation_probability_pct": 96
-        },
         "2026-12-19": {
           "temperature_f": 28.0,
           "cloud_cover_pct": 94.4,
@@ -3058,6 +2914,18 @@
           "precipitation_in": 0.5499999999999999,
           "visibility_mi": null,
           "precipitation_probability_pct": 70
+        },
+        "2026-12-25": {
+          "temperature_f": 30.0,
+          "cloud_cover_pct": 85.5,
+          "wind_speed_mph": 4.219523337333333,
+          "wind_gust_mph": 14.960128196000001,
+          "overnight_snowfall_in": 6.5,
+          "overnight_low_f": 25.0,
+          "humidity_pct": 94.0,
+          "precipitation_in": 0.6499999999999999,
+          "visibility_mi": null,
+          "precipitation_probability_pct": 80
         }
       },
       "forecastUrl": "https://api.weather.gov/gridpoints/SEW/165,67/forecast",
@@ -3065,18 +2933,6 @@
     },
     "47.4281,-121.4138": {
       "weatherByDay": {
-        "2026-12-18": {
-          "temperature_f": 35.0,
-          "cloud_cover_pct": 89.44444444444444,
-          "wind_speed_mph": 4.603116368,
-          "wind_gust_mph": 20.714023656,
-          "overnight_snowfall_in": 0.30000000000000004,
-          "overnight_low_f": 33.0,
-          "humidity_pct": 98.5,
-          "precipitation_in": 0.53,
-          "visibility_mi": 1.04222481265612,
-          "precipitation_probability_pct": 98
-        },
         "2026-12-19": {
           "temperature_f": 31.0,
           "cloud_cover_pct": 93.23076923076923,
@@ -3148,6 +3004,18 @@
           "precipitation_in": 0.63,
           "visibility_mi": null,
           "precipitation_probability_pct": 72
+        },
+        "2026-12-25": {
+          "temperature_f": 34.0,
+          "cloud_cover_pct": 83.66666666666667,
+          "wind_speed_mph": 2.87694773,
+          "wind_gust_mph": 14.960128196000001,
+          "overnight_snowfall_in": 6.9,
+          "overnight_low_f": 28.0,
+          "humidity_pct": 96.21428571428571,
+          "precipitation_in": 0.71,
+          "visibility_mi": null,
+          "precipitation_probability_pct": 76
         }
       },
       "forecastUrl": "https://api.weather.gov/gridpoints/SEW/152,54/forecast",
@@ -3155,18 +3023,6 @@
     },
     "46.9354,-121.5045": {
       "weatherByDay": {
-        "2026-12-18": {
-          "temperature_f": 32.0,
-          "cloud_cover_pct": 89.8,
-          "wind_speed_mph": 14.466937156571428,
-          "wind_gust_mph": 39.126489128,
-          "overnight_snowfall_in": 4.000000000000001,
-          "overnight_low_f": 29.0,
-          "humidity_pct": 94.5,
-          "precipitation_in": 0.31,
-          "visibility_mi": 1.9400048218524364,
-          "precipitation_probability_pct": 99
-        },
         "2026-12-19": {
           "temperature_f": 27.0,
           "cloud_cover_pct": 96.83333333333333,
@@ -3238,6 +3094,18 @@
           "precipitation_in": 0.56,
           "visibility_mi": null,
           "precipitation_probability_pct": 71
+        },
+        "2026-12-25": {
+          "temperature_f": 31.0,
+          "cloud_cover_pct": 82.0,
+          "wind_speed_mph": 9.781622281999999,
+          "wind_gust_mph": 27.618698208,
+          "overnight_snowfall_in": 6.200000000000001,
+          "overnight_low_f": 26.0,
+          "humidity_pct": 93.91666666666667,
+          "precipitation_in": 0.62,
+          "visibility_mi": null,
+          "precipitation_probability_pct": 77
         }
       },
       "forecastUrl": "https://api.weather.gov/gridpoints/SEW/145,31/forecast",
